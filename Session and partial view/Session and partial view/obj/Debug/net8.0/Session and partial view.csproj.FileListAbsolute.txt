@@ -1,0 +1,33 @@
+D:\Asp Work\Session and partial view\Session and partial view\bin\Debug\net8.0\appsettings.Development.json
+D:\Asp Work\Session and partial view\Session and partial view\bin\Debug\net8.0\appsettings.json
+D:\Asp Work\Session and partial view\Session and partial view\bin\Debug\net8.0\Session and partial view.staticwebassets.runtime.json
+D:\Asp Work\Session and partial view\Session and partial view\bin\Debug\net8.0\Session and partial view.staticwebassets.endpoints.json
+D:\Asp Work\Session and partial view\Session and partial view\bin\Debug\net8.0\Session and partial view.exe
+D:\Asp Work\Session and partial view\Session and partial view\bin\Debug\net8.0\Session and partial view.deps.json
+D:\Asp Work\Session and partial view\Session and partial view\bin\Debug\net8.0\Session and partial view.runtimeconfig.json
+D:\Asp Work\Session and partial view\Session and partial view\bin\Debug\net8.0\Session and partial view.dll
+D:\Asp Work\Session and partial view\Session and partial view\bin\Debug\net8.0\Session and partial view.pdb
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\Session and partial view.GeneratedMSBuildEditorConfig.editorconfig
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\Session and partial view.AssemblyInfoInputs.cache
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\Session and partial view.AssemblyInfo.cs
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\Session and partial view.csproj.CoreCompileInputs.cache
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\Session and partial view.MvcApplicationPartsAssemblyInfo.cache
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\Session and partial view.RazorAssemblyInfo.cache
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\Session and partial view.RazorAssemblyInfo.cs
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\scopedcss\bundle\Session and partial view.styles.css
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\scopedcss\projectbundle\Session and partial view.bundle.scp.css
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\staticwebassets.build.json
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\staticwebassets.development.json
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\Session and partial view.dll
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\refint\Session and partial view.dll
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\Session and partial view.pdb
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\Session and partial view.genruntimeconfig.cache
+D:\Asp Work\Session and partial view\Session and partial view\obj\Debug\net8.0\ref\Session and partial view.dll
